@@ -2234,7 +2234,7 @@
       </Placemark>
       <Placemark>
         <name>C0081</name>
-        <description><![CDATA[Nombre_parada: Aguirre Camara 310<br>ID_recorrido: L302, L402, L404]]></description>
+        <description><![CDATA[Nombre_parada: Aguirre Camara 310<br>ID_recorrido: L302,��L402, L404]]></description>
         <styleUrl>#icon-1899-01579B</styleUrl>
         <ExtendedData>
           <Data name="Nombre_parada">
