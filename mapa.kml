@@ -323,7 +323,7 @@
       </Placemark>
       <Placemark>
         <name>C0009</name>
-        <description><![CDATA[Nombre_parada: 3 de febrero 106<br>ID_recorrido: L101, L102, L103, L104, L106, L107,��L203, L301, L303, L401, L403, L501, L601, L701]]></description>
+        <description><![CDATA[Nombre_parada: 3 de febrero 106<br>ID_recorrido: L101, L102, L103, L104, L106, L107, L203, L301, L303, L401, L403, L501, L601, L701]]></description>
         <styleUrl>#icon-1899-01579B</styleUrl>
         <ExtendedData>
           <Data name="Nombre_parada">
